@@ -45,6 +45,15 @@ Responsive-Portfolio-Website/
 └── images/
     └── profile.jpg
 ```
+## 📸 Screenshots
+
+### 💻 Desktop View
+
+![Desktop View](screenshots/desktop.png)
+
+### 📱 Mobile View
+
+![Mobile View](screenshots/mobile.png)
 
 ## 🎯 Project Objective
 
